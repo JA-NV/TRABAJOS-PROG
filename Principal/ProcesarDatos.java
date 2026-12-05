@@ -28,7 +28,7 @@ public class ProcesarDatos {
         return;
         }
         
-String resumen = "Datos del participante\n" + "----------------\n" + "Matricula: " + (matricula) + "\n" + "Nombres: " + (nombre) + "\n"+ "Apellidos: " + (matricula) + "\n" + "Cuatrimestre: " + (cuatri != null ? cuatri : "N/A");
+String resumen = "Datos del participante\n" + "----------------\n" + "Matricula: " + (matricula) + "\n" + "Nombres: " + (nombre) + "\n"+ "Apellidos: " + (apellidos) + "\n" + "Cuatrimestre: " + (cuatri != null ? cuatri : "N/A");
 JOptionPane.showMessageDialog(null, resumen, "Informacion del Participante", JOptionPane.INFORMATION_MESSAGE);
 }
 
